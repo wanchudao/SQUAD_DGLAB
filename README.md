@@ -1,8 +1,10 @@
-# SQUAD X DGLAB · Windows x64 步兵 2K 实验版
+# SQUAD × DG-LAB 2.0 BETA
 
-构建版本 `2.0.0-rc.6-ui.7-infantry2k.exp.3-fix.3`
+Windows x64 · 步兵 2K 版 · `2.0.0-rc.6-ui.7-infantry2k.exp.3-fix.3`
 
-面向 Squad 的独立桌面反馈工具。从游戏画面识别压制（BETA）、流血、濒死和死亡，将对应反馈提交给 DG-LAB APP。可在本机使用载具 HUD 反馈，并通过图形规则编辑器配置挑战模式。
+SQUAD × DG-LAB 从《Squad》的游戏画面识别流血、濒死、死亡和压制（BETA），通过 DG-LAB APP 将对应反馈发送到设备。玩家可以为不同事件设置强度和波形，也可以读取载具 HUD、在驾驶员与炮手之间共享车况，或用图形规则编辑器配置挑战模式。
+
+**[下载 Windows x64 程序包（fix.3）](https://github.com/wanchudao/SQUAD_DGLAB/releases/download/v2.0.0-beta.1/SQUAD_DGLAB_2.0.0-rc.6-ui.7-infantry2k.exp.3-fix.3_win-x64.zip)** · [发布说明](https://github.com/wanchudao/SQUAD_DGLAB/releases/tag/v2.0.0-beta.1) · [SHA-256 校验文件](https://github.com/wanchudao/SQUAD_DGLAB/releases/download/v2.0.0-beta.1/SQUAD_DGLAB_2.0.0-rc.6-ui.7-infantry2k.exp.3-fix.3_win-x64.zip.sha256)
 
 ## 运行要求
 
@@ -14,7 +16,7 @@ ZIP 带有 Python、Qt、Node.js、DirectML、模型和波形。运行时无需�
 
 ## 开始使用
 
-1. 完整解压 ZIP，保留 `SQUAD_DGLAB.exe` 和同目录的 `_internal`，双击 EXE。
+1. 首次安装时，将下载的 ZIP 完整解压到一个目录，保留 `SQUAD_DGLAB.exe` 和同目录的 `_internal`，再双击 EXE。升级时先退出旧版，将新版解压到新目录。
 2. 在「运行」页选择 Squad 游戏窗口。在「配对」页选择与手机互通的局域网地址，用 DG-LAB APP 扫码。
 3. 核对 A/B 通道上限，设置经个人确认的强度与波形，再手动点「开始」。要停止输出，点「停止本机反馈」。
 4. APP 重连时先归零，手动点「开始」后恢复反馈。查看或导出诊断可用「日志」页。
@@ -37,8 +39,12 @@ ZIP 带有 Python、Qt、Node.js、DirectML、模型和波形。运行时无需�
 
 炮手端在同一会话切换本地画面尺寸时，若驾驶员共享车况仍有效、且本地采集继续提供完整有效画面，当前载具任务会继续。共享断开或急停时仍会取消对应输出。
 
-## 源码入口
+## 本版验证
 
-Qt 桌面入口为 `qt_desktop.py`。画面采集、推理、事件、配置和连接在 `squad_v2/`，本地中继在 `runtime/relay/`，回归测试在 `tests_v2/`。实验包使用 `tools/build_release.py --kind desktop` 和隔离构建、报告目录生成。仓库中的历史文档和兼容产品属于早期构建记录。
+在 1920×1080 本机步兵实测中，两次濒死都先触发濒死反馈，游戏确认死亡后各触发一次死亡反馈。2560×1440 的濒死与死亡判定已用缩放录像回放验证。载具共享通过本机双进程回环测试，本轮未做双机联机实测。
 
-本软件使用以 GNU LGPL v3 提供的 Qt 和 Qt for Python。随包许可见「第三方许可」。源码仓库内的许可来源说明在 `docs/qt_ui/第三方许可.md`。
+## 源码与构建
+
+Qt 桌面入口为 `qt_desktop.py`。画面采集、推理、事件、配置和连接在 `squad_v2/`，本地中继在 `runtime/relay/`，回归测试在 `tests_v2/`。复现发布版时，检出标签 `v2.0.0-beta.1`，从上方 fix.3 程序包还原对应的模型和运行资源，再安装锁定依赖并构建。[源码构建步骤](release/SOURCE_BUILD.md)
+
+本软件使用以 GNU LGPL v3 提供的 Qt 和 Qt for Python。随包许可见「第三方许可」目录。[第三方许可与来源](docs/qt_ui/第三方许可.md)

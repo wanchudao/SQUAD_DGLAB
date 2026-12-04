@@ -1,6 +1,6 @@
 # 步兵 2K fix.3 对应源码
 
-此标签的应用源码来自已验收的 fix.3 发布目录。Qt 界面、Python 模块、Node 中继、构建脚本及依赖锁定文件对应本次 2K 桌面包。标准版另以原版 ZIP 提供。
+此标签的应用源码来自已验收的 fix.3 发布目录。Qt 界面、Python 模块、Node 中继、构建脚本及依赖锁定文件对应本次 2K 桌面包。构建所需的运行资源可从 [fix.3 发布页](https://github.com/wanchudao/SQUAD_DGLAB/releases/tag/v2.0.0-beta.1)的步兵 2K 程序包还原。
 
 在 Windows x64 上将本标签检出到新目录，将同次 Release 的步兵 2K ZIP 下载到本地。用 Python 3.14.7 运行下列命令，从定版 ZIP 取回模型权重、第三方运行时、波形和图像资源。脚本会核对 ZIP 和每个资源的 SHA-256。
 
