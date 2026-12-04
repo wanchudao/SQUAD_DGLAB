@@ -1,0 +1,302 @@
+{
+  "id": "squad_dglab_vehicle_observer",
+  "name": "SQUAD DG-LAB",
+  "version": "2.0.0-rc.6-ui.5",
+  "sdk": "1",
+  "author": "wanchudao",
+  "description": "雷霆三种压制识别模式与载具观察。雷霆 2.0 设备反馈使用独立桌面版。",
+  "entry": "SQUAD_DGHUB.exe",
+  "capabilities": {
+    "startup_check": true
+  },
+  "config_schema": [
+    {
+      "section": "采集设置",
+      "fields": [
+        {
+          "key": "run_enabled",
+          "type": "bool",
+          "label": "运行识别（切换来源或压制观察后请重新开启）",
+          "default": false
+        },
+        {
+          "key": "capture_mode",
+          "type": "select",
+          "label": "识别来源",
+          "default": "window",
+          "options": [
+            {
+              "label": "游戏窗口",
+              "value": "window"
+            },
+            {
+              "label": "显示器",
+              "value": "monitor"
+            }
+          ]
+        },
+        {
+          "key": "window_process",
+          "type": "text",
+          "label": "游戏进程",
+          "default": "SquadGame.exe"
+        },
+        {
+          "key": "window_title",
+          "type": "text",
+          "label": "窗口标题包含（留空自动查找）",
+          "default": ""
+        },
+        {
+          "key": "monitor_index",
+          "type": "number",
+          "label": "显示器编号",
+          "default": 1,
+          "min": 1,
+          "max": 64,
+          "step": 1
+        },
+        {
+          "key": "monitor_device",
+          "type": "text",
+          "label": "显示器设备标识（自动保存）",
+          "default": ""
+        }
+      ]
+    },
+    {
+      "section": "识别设置",
+      "fields": [
+        {
+          "key": "operation_mode",
+          "type": "select",
+          "label": "运行模式（切换后重新开启运行；载具仅观察）",
+          "default": "infantry",
+          "options": [
+            {
+              "label": "步兵",
+              "value": "infantry"
+            },
+            {
+              "label": "载具观察",
+              "value": "vehicle"
+            }
+          ]
+        },
+        {
+          "key": "vehicle_role",
+          "type": "select",
+          "label": "载具角色（仅观察）",
+          "default": "local",
+          "options": [
+            {
+              "label": "本机",
+              "value": "local"
+            },
+            {
+              "label": "驾驶员分享",
+              "value": "driver"
+            },
+            {
+              "label": "炮手接收",
+              "value": "gunner"
+            }
+          ]
+        },
+        {
+          "key": "gunner_receive_only",
+          "type": "bool",
+          "label": "纯接收（载具／炮手接收，无需本机游戏，仅观察）",
+          "default": false
+        },
+        {
+          "key": "vehicle_local_enabled",
+          "type": "bool",
+          "label": "本机载具HUD观察",
+          "default": false
+        },
+        {
+          "key": "driver_local_personal",
+          "type": "bool",
+          "label": "驾驶员启用本机人物识别",
+          "default": false
+        },
+        {
+          "key": "vehicle_share_enabled",
+          "type": "bool",
+          "label": "启用车况共享",
+          "default": false
+        },
+        {
+          "key": "vehicle_share_port",
+          "type": "number",
+          "label": "共享端口",
+          "default": 8766,
+          "min": 1,
+          "max": 65535,
+          "step": 1
+        },
+        {
+          "key": "vehicle_peer_address",
+          "type": "text",
+          "label": "驾驶员地址",
+          "default": ""
+        },
+        {
+          "key": "vehicle_pair_code",
+          "type": "text",
+          "label": "共享配对码",
+          "default": ""
+        },
+        {
+          "key": "suppression_enabled",
+          "type": "bool",
+          "label": "压制观察（仅显示，不反馈；切换后重新开启运行）",
+          "default": false
+        },
+        {
+          "key": "suppression_model",
+          "type": "select",
+          "label": "压制识别模型（切换后请重新开启运行）",
+          "default": "round9_e5",
+          "options": [
+            {
+              "label": "雷霆 1.0",
+              "value": "s00"
+            },
+            {
+              "label": "雷霆 2.0 · 平衡增强",
+              "value": "round9_e5"
+            },
+            {
+              "label": "雷霆 2.0 · 高灵敏",
+              "value": "round11_e5"
+            }
+          ]
+        },
+        {
+          "key": "backend",
+          "type": "select",
+          "label": "推理设备",
+          "default": "directml",
+          "options": [
+            {
+              "label": "显卡DirectML",
+              "value": "directml"
+            }
+          ]
+        },
+        {
+          "key": "adapter_index",
+          "type": "number",
+          "label": "显卡编号（-1自动）",
+          "default": -1,
+          "min": -1,
+          "max": 64,
+          "step": 1
+        },
+        {
+          "key": "vision_confidence",
+          "type": "number",
+          "label": "置信度门槛",
+          "default": 0.85,
+          "min": 0.01,
+          "max": 1,
+          "step": 0.01
+        },
+        {
+          "key": "frame_interval",
+          "type": "number",
+          "label": "识别间隔（秒）",
+          "default": 0.5,
+          "min": 0.1,
+          "max": 5,
+          "step": 0.1
+        }
+      ]
+    },
+    {
+      "section": "旧版反馈设置（当前宿主仅观察）",
+      "fields": [
+        {
+          "key": "bleeding_delta_pct",
+          "type": "percent",
+          "label": "流血增量百分比",
+          "default": 15,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "bleeding_duration_s",
+          "type": "duration",
+          "label": "流血时长（秒）",
+          "default": 2.0,
+          "min": 0.1,
+          "max": 30
+        },
+        {
+          "key": "incap_delta_pct",
+          "type": "percent",
+          "label": "倒地增量百分比",
+          "default": 30,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "incap_duration_s",
+          "type": "duration",
+          "label": "倒地时长（秒）",
+          "default": 4.0,
+          "min": 0.1,
+          "max": 30
+        },
+        {
+          "key": "death_delta_pct",
+          "type": "percent",
+          "label": "死亡增量百分比",
+          "default": 50,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "death_duration_s",
+          "type": "duration",
+          "label": "死亡时长（秒）",
+          "default": 5.0,
+          "min": 0.1,
+          "max": 30
+        },
+        {
+          "key": "channel",
+          "type": "channel",
+          "label": "通道",
+          "default": "both"
+        },
+        {
+          "key": "preset",
+          "type": "preset",
+          "label": "共用波形预设（各项留空时使用）",
+          "default": ""
+        },
+        {
+          "key": "bleeding_preset",
+          "type": "preset",
+          "label": "流血波形预设（留空使用共用预设）",
+          "default": ""
+        },
+        {
+          "key": "incap_preset",
+          "type": "preset",
+          "label": "倒地波形预设（留空使用共用预设）",
+          "default": ""
+        },
+        {
+          "key": "death_preset",
+          "type": "preset",
+          "label": "死亡波形预设（留空使用共用预设）",
+          "default": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "version": "2.0.0-rc.6-ui.7-infantry2k.exp.3-fix.3",
+  "archive": "SQUAD_DGLAB_2.0.0-rc.6-ui.7-infantry2k.exp.3-fix.3_win-x64.zip",
+  "sha256": "91617340fc8cf789d71e2bb0cf2d298007f13a4ae3f341b4ab1ebe95454d1411",
+  "files": {
+    "model/B_v2_fp32.onnx": {
+      "entry": "SQUAD_DGLAB/_internal/model/B_v2_fp32.onnx",
+      "sha256": "4749a27e8ce5f87f0709d7a65ffe99c62c4bce2cd0d63eea07ff2cc96ce023a3"
+    },
+    "model/suppression_thunder2/exports/round11_e5_fp32.onnx": {
+      "entry": "SQUAD_DGLAB/_internal/model/suppression_thunder2/exports/round11_e5_fp32.onnx",
+      "sha256": "023969edaed7b5108703ea73377dccfe4acc31d3ac0cd2a03b8ae481776612ad"
+    },
+    "model/suppression_thunder2/exports/round9_e5_fp32.onnx": {
+      "entry": "SQUAD_DGLAB/_internal/model/suppression_thunder2/exports/round9_e5_fp32.onnx",
+      "sha256": "c29ebd874dc8a8c6a1107032232869a724345946383f435d45c11cdac781f9cb"
+    },
+    "model/suppression_thunder3/observer_fp32.onnx": {
+      "entry": "SQUAD_DGLAB/_internal/model/suppression_thunder3/observer_fp32.onnx",
+      "sha256": "fb21b133cbcb02ac2368b5e3c79f2ef49065d69dcbb822920cbc3f5e64e652d0"
+    },
+    "model/vehicle/ammo_01.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/ammo_01.png",
+      "sha256": "cee3257d95b82fca3121b9c9c89ce8f585e9a4ed4a25158d7096ebdba665acac"
+    },
+    "model/vehicle/ammo_28.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/ammo_28.png",
+      "sha256": "a3bea29ef5391e545d49afb5bd5ea59d6ac3005bf52fb9e3daa4de1821cd2ea4"
+    },
+    "model/vehicle/ammo_31.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/ammo_31.png",
+      "sha256": "a8f059741a1d505b4bff55f8764bf24ccc87b26e9518d47a999bb130cb5d1a05"
+    },
+    "model/vehicle/ammo_45.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/ammo_45.png",
+      "sha256": "d0407fd17b0faf4738b79e0c017089011653279775adc85a7e8455718fe6b058"
+    },
+    "model/vehicle/ammo_48.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/ammo_48.png",
+      "sha256": "b00bcd511544e021ea17dc56952dbdd3d47816fee24f3054887cff8157cc61e4"
+    },
+    "model/vehicle/calibration.json": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/calibration.json",
+      "sha256": "a8035492f8e3b5c01ec2a7cf2e400c9284f8401411bb06e19ce87f26f7796d7f"
+    },
+    "model/vehicle/calibration_hull_reference.json": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/calibration_hull_reference.json",
+      "sha256": "c7d214b3edde1ba2dd29b916bd586b2df794f828b8a1e929f32757e6f74eecff"
+    },
+    "model/vehicle/calibration_ring_manual_reference.json": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/calibration_ring_manual_reference.json",
+      "sha256": "ce64295240f6bd45ae84b8dcf3f4e40ce0913b4acd82404af14dddab64218ea9"
+    },
+    "model/vehicle/driver_hud.meta.json": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/driver_hud.meta.json",
+      "sha256": "da191a91b2730ea7a4665e987e46fa9429e94cb7ff79ea7572081b38ea0b2566"
+    },
+    "model/vehicle/driver_hud.onnx": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/driver_hud.onnx",
+      "sha256": "dd83eb3445c1fb78b3dc56357b60fae18c77a0bf5df242ffb6bff87dfb34da32"
+    },
+    "model/vehicle/engine_01.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/engine_01.png",
+      "sha256": "d4c9dc24e8c94a44002fe3f4fd6c0615f3e289243f2a448797faaa2ccf24c970"
+    },
+    "model/vehicle/engine_22.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/engine_22.png",
+      "sha256": "ae1d12c9e3f862618be9b81ad1cf781578336a45db9885789079538d4fc4298e"
+    },
+    "model/vehicle/engine_25.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/engine_25.png",
+      "sha256": "9cef9278230115bac408207096d41dd96c8ad9ae27ee4a047764c59c6078eb51"
+    },
+    "model/vehicle/engine_30.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/engine_30.png",
+      "sha256": "a8ca5f2654e2b2eee79b034ba51a50f01d3661cbb4fb6689500d51dba189df70"
+    },
+    "model/vehicle/engine_42.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/engine_42.png",
+      "sha256": "e3c88ac2215e36fe75bc7cc64c2a8e32a483ae145236f48352b871ac69765754"
+    },
+    "model/vehicle/marker.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/marker.png",
+      "sha256": "7738cdb7c9e68a4f010b661ef14a95d688f1aea0be4c3d4cdf3c6d3cd15553f0"
+    },
+    "model/vehicle/speed_arc_01.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/speed_arc_01.png",
+      "sha256": "505ee840cc3ae122bb44392c007affba7dbd88722b5812ac75357a71f156524c"
+    },
+    "model/vehicle/speed_arc_07.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/speed_arc_07.png",
+      "sha256": "a38190f935f411c6a3a629d9613796e319d0ed21a4fafbdc5df117b370c7ba21"
+    },
+    "model/vehicle/speed_arc_15.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/speed_arc_15.png",
+      "sha256": "022386e4b626c14a179f851d757d23925648d905a92b73bed1b1f88ef92d3bb7"
+    },
+    "model/vehicle/speed_arc_19.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/speed_arc_19.png",
+      "sha256": "fefb190e268dc4f6cc31a9745dca6dd724ba55f0c6809d123aa53148a9d777e0"
+    },
+    "model/vehicle/speed_arc_34.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/speed_arc_34.png",
+      "sha256": "8b367a7c68a6c04ac9658b1b3f3b8b308e8fd4031f22d58cd5e11b1538547625"
+    },
+    "model/vehicle/speed_arc_39.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/speed_arc_39.png",
+      "sha256": "18b1a0aa66d08d365449a260038c47967f765561f3c44c571e4ec58810e5e265"
+    },
+    "model/vehicle/speed_arc_48.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/speed_arc_48.png",
+      "sha256": "ca2289369a2080dbea04a40cbf0f3bb51d7086d4c3fd675ab3b0e741104feca2"
+    },
+    "model/vehicle/track_01.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/track_01.png",
+      "sha256": "3217881b868ab6c80934d1fd8ca1138da6f9502b0a158b10d15d7909b35328bf"
+    },
+    "model/vehicle/track_23.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/track_23.png",
+      "sha256": "e48ebe2449bf484d4aebf6fb97bda6ef3c06a47f52bdf5f4f0d0b956e65fa8a9"
+    },
+    "model/vehicle/track_24.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/track_24.png",
+      "sha256": "0300fb6ebb8928216169a8fd9705a6870d16e530079a354962d470b1be7da379"
+    },
+    "model/vehicle/track_25.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/track_25.png",
+      "sha256": "973061ae1f51912d4e46ddf413c934e7b7d195d3c44e8baa1ee4d0a764c4091e"
+    },
+    "model/vehicle/track_30.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/track_30.png",
+      "sha256": "b51df745a15c4adc062d860f14324344ad4ddf48aeb55f108d44fe89db74330b"
+    },
+    "model/vehicle/turret_01.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/turret_01.png",
+      "sha256": "fadd0e9fe1a509ff62e8ed1b50b9f47779cca075409ec7f0ef19643022a4bdd6"
+    },
+    "model/vehicle/turret_26.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/turret_26.png",
+      "sha256": "15b7116eb1633435ff02ab76c4bc042dd0c766ea46ddb0609400c5ad887bb4fd"
+    },
+    "model/vehicle/turret_28.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/turret_28.png",
+      "sha256": "83ea7ef385ddad6ef2e736b06b41eba281e30500e52860120f372c2e73fe8666"
+    },
+    "model/vehicle/turret_31.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/turret_31.png",
+      "sha256": "e4412594bc6b97f73be35aae6c120449defa3522df59f736f9b05068ce366bc7"
+    },
+    "model/vehicle/turret_32.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/turret_32.png",
+      "sha256": "fe6a0dd079fa431ca025ee322e0cc20e8d6f23831ae285fe0405a9f3ff2221df"
+    },
+    "model/vehicle/wheel_07.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/wheel_07.png",
+      "sha256": "5f146b701bb487eb335f7989ff6862c7a618164a0c9954241882c723d5270678"
+    },
+    "model/vehicle/wheel_35.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/wheel_35.png",
+      "sha256": "be06e22823d251ead672c306afefe9712728ad94754b9857bf6c4d5085d319f2"
+    },
+    "model/vehicle/wheel_37.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/wheel_37.png",
+      "sha256": "576c1f3e2ee2f4de543d33d835c90e94490c023f922955ce2b75f2830b2e67bf"
+    },
+    "model/vehicle/wheel_38.png": {
+      "entry": "SQUAD_DGLAB/_internal/model/vehicle/wheel_38.png",
+      "sha256": "da5dfed629506fb840118229c96cbdf4d9a85e65049468c7cc3f55d6f3a7aa20"
+    },
+    "runtime/node/node.exe": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/node/node.exe",
+      "sha256": "ba93f9a70bd86fce3ebbb39ec758501458453467aa92a34a0a3602d1e3fc2b9c"
+    },
+    "runtime/relay/node_modules/.package-lock.json": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/.package-lock.json",
+      "sha256": "6e4f22fbda7ed394ed0af355bcc31f75dc949d6e61a578647e4ec6caddb4bc8d"
+    },
+    "runtime/relay/node_modules/ws/browser.js": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/ws/browser.js",
+      "sha256": "010da44addea1d88b2b732540c3f1fd0cbcb28926b96623d4c64222e0ead2d0e"
+    },
+    "runtime/relay/node_modules/ws/index.js": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/ws/index.js",
+      "sha256": "924564d5be26d59b9682c4263f68320e48dde7240bd2d1ad17ec305537429dd2"
+    },
+    "runtime/relay/node_modules/ws/lib/buffer-util.js": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/ws/lib/buffer-util.js",
+      "sha256": "8b0a45739132f82e25ea13163780abf547ccfe989267f3eb7abb475beec92da3"
+    },
+    "runtime/relay/node_modules/ws/lib/constants.js": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/ws/lib/constants.js",
+      "sha256": "391e823142b8b370e55a2fd32b022deaf03b8415c56000009674ebc86a0b4f86"
+    },
+    "runtime/relay/node_modules/ws/lib/event-target.js": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/ws/lib/event-target.js",
+      "sha256": "c45d3c6e12d170c860c0c3f1a050aa0f864d9806632b609a1e607d675aba128c"
+    },
+    "runtime/relay/node_modules/ws/lib/extension.js": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/ws/lib/extension.js",
+      "sha256": "852564f0f6b460287043803eae732666fb5610f676874354fc89f06aa4e986ed"
+    },
+    "runtime/relay/node_modules/ws/lib/limiter.js": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/ws/lib/limiter.js",
+      "sha256": "e0469d4b83f6ba764b15f80e1766b75c136fbff68f048f4c050f0b1c7f065f69"
+    },
+    "runtime/relay/node_modules/ws/lib/permessage-deflate.js": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/ws/lib/permessage-deflate.js",
+      "sha256": "16a91536988a53c23047ee5882392068728a839a244178c3b09b8c54982f58b0"
+    },
+    "runtime/relay/node_modules/ws/lib/receiver.js": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/ws/lib/receiver.js",
+      "sha256": "a6ada33c9a2d54eaf595824b821ea89ca2c6395f89aa06755c52142148274884"
+    },
+    "runtime/relay/node_modules/ws/lib/sender.js": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/ws/lib/sender.js",
+      "sha256": "d0791d30c3defd44dcabbddb879a901c757993fea2c00a7ffea01d53b23b4b77"
+    },
+    "runtime/relay/node_modules/ws/lib/stream.js": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/ws/lib/stream.js",
+      "sha256": "a56fcb6e2b152097ee820b6f5410b1f71e59819b45d08d9f8bda588fe39070ec"
+    },
+    "runtime/relay/node_modules/ws/lib/subprotocol.js": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/ws/lib/subprotocol.js",
+      "sha256": "be3f6323d6f549568577dcba9004c1479d95c65a7abb0fe0c582875b9fac0b7c"
+    },
+    "runtime/relay/node_modules/ws/lib/validation.js": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/ws/lib/validation.js",
+      "sha256": "41ce8e83d0d434132e1704895fedb91f6703a701b42d91c80954ab29b2845593"
+    },
+    "runtime/relay/node_modules/ws/lib/websocket-server.js": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/ws/lib/websocket-server.js",
+      "sha256": "6d8dd89a841748c80445fd5fcdb5ba8005369b53cc3525135e11304c8b9c55e5"
+    },
+    "runtime/relay/node_modules/ws/lib/websocket.js": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/ws/lib/websocket.js",
+      "sha256": "7ccf305925f0cdb74e06b75b4c84de134b1bd771a220ef409b24520def08128f"
+    },
+    "runtime/relay/node_modules/ws/LICENSE": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/ws/LICENSE",
+      "sha256": "2b29dcfe0d6471f7e8c92c5fb38c9f93edee10330937055440192f1832b1ecef"
+    },
+    "runtime/relay/node_modules/ws/package.json": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/ws/package.json",
+      "sha256": "c1ef91ca04eb4754c011c5f0e7638b5078ff71104fada400c44ac761cf93e0b1"
+    },
+    "runtime/relay/node_modules/ws/README.md": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/ws/README.md",
+      "sha256": "bb979132f3cbff08ce47f36d041e18071f8f534d01f591c0b129ba7abf1e480e"
+    },
+    "runtime/relay/node_modules/ws/wrapper.mjs": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/relay/node_modules/ws/wrapper.mjs",
+      "sha256": "fe154662301fd558f935f9c217fccbe7a7dac02ff39e648a000589403ff27c7f"
+    },
+    "runtime/waveform_catalog.json": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/waveform_catalog.json",
+      "sha256": "f0326e2a432e7480f6435f4af9a157dfc89efa8ed8029732b16cec3706f5d27a"
+    },
+    "runtime/waveforms.json": {
+      "entry": "SQUAD_DGLAB/_internal/runtime/waveforms.json",
+      "sha256": "f788857e0d3e8f12a0ca72d33ad62bf696e08d9e8cc793285c891333d804cccd"
+    },
+    "squad_v2/qml/assets/squad_x_dglab_program_icon.png": {
+      "entry": "SQUAD_DGLAB/_internal/squad_v2/qml/assets/squad_x_dglab_program_icon.png",
+      "sha256": "1cfcf32a5ae4b3af9efc09d36021fc38c37c7ab295af4e265341bd07e736c821"
+    }
+  }
+}

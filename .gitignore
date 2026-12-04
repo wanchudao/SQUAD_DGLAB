@@ -47,3 +47,15 @@ samples/
 # Keep model
 !model/
 !model/*.pt
+
+# v2 isolated development tools and generated delivery artifacts
+.build/
+build/
+dist/
+release/
+reports/v2_build/
+Ultralytics/
+model/export_settings/
+model/B_v2_fp32.onnx
+runtime/node/
+*.spec

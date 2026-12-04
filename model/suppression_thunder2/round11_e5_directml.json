@@ -1,0 +1,22 @@
+{
+  "model": "exports/round11_e5_fp32.onnx",
+  "runtime": {
+    "sha256_expected": "023969edaed7b5108703ea73377dccfe4acc31d3ac0cd2a03b8ae481776612ad",
+    "threshold": 0.7140057879359021,
+    "backend": "directml",
+    "adapter_index": 0,
+    "cpu_threads": 2,
+    "strict_placement": true,
+    "preparation": "lut"
+  },
+  "cadence_hz": 5,
+  "input_frames": 1,
+  "validated_versions": {
+    "onnxruntime": "1.24.4",
+    "opencv": "5.0.0",
+    "numpy": "2.5.4"
+  },
+  "source_checkpoint_sha256": "3eaf0dcdc55b26ceaf1c0a3c3e491f65224f168f6123b0987eb733eef7fb0f83",
+  "version": 1,
+  "scope": "offline verified backend candidate; no deployment"
+}

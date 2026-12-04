@@ -1,0 +1,9 @@
+{
+  "name": "squad-private-relay",
+  "version": "2.0.0-rc.1",
+  "private": true,
+  "description": "Single controller DG-LAB SOCKET v2 relay with owned, cancellable channel tasks",
+  "dependencies": {
+    "ws": "8.22.0"
+  }
+}
